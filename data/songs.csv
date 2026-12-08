@@ -1,4 +1,4 @@
-song_id,url_id,title_ja,title_en,work_id,scene_ja,scene_en,theme_character_ids,youtube_url,old_youtube_url,description_ja,description_en
+﻿song_id,url_id,title_ja,title_en,work_id,scene_ja,scene_en,theme_character_ids,youtube_url,old_youtube_url,description_ja,description_en
 M001,kt001,Speculam de Porta,Speculam de Porta,P001,タイトル画面,Title theme,,https://youtu.be/nAr0WukhaWA,,,
 M002,kt002,暗鬱桜都15-31,Cheerless Cherry's Capital 15-31,P001,1面道中のテーマ,Stage 1 theme,,https://youtu.be/5pSLMCtFb1E,,,
 M003,kt003,バリアブルメンタリティ,Variable Mentality,P001,1面ボス鶴城なた乃のテーマ,Natano's theme,C003,https://youtu.be/Ul8a489fAag,,,
@@ -50,3 +50,4 @@ M048,kt048,奫淪たる新世界,Submerged Abyssal Domain,P004,4面道中のテ�
 M049,kt049,誰ガ為ニ此ノ羽ハ,For Whom Are These Pinions,P004,4面ボス濡羽屋亞澄のテーマ,Asumi's theme,C023,https://youtu.be/LJpZb0MU2QE,,,
 M050,kt050,事象の分水嶺 〜No Turning Back,Event Divide - No Turning Back,P004,5面道中のテーマ,Stage 5 theme,,https://youtu.be/XFKTHOLjUco,,,
 M051,kt051,Unlock the Dream!!,Unlock the Dream!!,P004,5面ボス瑞兆智香のテーマ,Tomoka's theme,C024,https://youtu.be/uOmvthMh548,,,
+M052,kt052,表参道で逢いましょう,A Rendezvous on the Sacred Path,P004,6面道中のテーマ,Stage 6 theme,,https://youtu.be/EvRMaM9zLho,,,
